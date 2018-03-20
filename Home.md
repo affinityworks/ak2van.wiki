@@ -87,5 +87,5 @@ number of RSVP's: 30-40K
 
 unique events: probably 1,000K
 
-Code from MoveOn impl:
+Example code:
 * https://drive.google.com/drive/folders/1BlqTbKWt1IW3pAWyDL-ZjdI5c0d-M6C0
